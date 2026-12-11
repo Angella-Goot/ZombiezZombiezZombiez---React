@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Russo One', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #2d2c2c;
+}
+
+body {
+    background-color: #5d5a5a;
+}
+
+input:focus, select:focus {
+    outline: none;
+}
+
+/* NAV */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #5d5a5a;
+    padding: 0 80px;
+}
+
+.logo {
+    width: 250px;
+    height: 200px;
+}
+
+.nav__link--list {
+    display: flex;
+    list-style: none;
+}
+
+.nav__link {
+    margin: 0 20px;
+    font-size: 22px;
+    letter-spacing: .5px;
+    transition: color 300ms ease, text-shadow 300ms ease;
+}
+
+.nav__link:hover {
+  color: #5cae39;
+  text-shadow:
+    0 0 4px #5cae39,
+    0 0 8px #5cae39,
+    0 0 16px #5cae39,
+    0 0 32px #5cae39;
+}
+
+/* HEADER */
+
+.title__wrapper {
+    height: calc(100vh - 200px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+.header__title {
+    text-align: center;
+    font-size: 80px;
+    letter-spacing: 2px;
+    padding: 0 36px;
+}
+
+.header__subtitle {
+    display: flex;
+    align-items: center;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+.mini__logo {
+    width: 150px;
+    height: 150px;
+    padding-top: 8px;
+}
+
+.header__input--index {
+    width: 100%;
+    max-width: 524px;
+    height: 80px;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+input {
+    width: 100%;
+    background-color: transparent;
+    border-radius: 500px;
+    border: 3px solid #514f4f;
+    padding: 20px 192px 20px 32px;
+    color: #6f8f39;
+    font-size: 16px;
+    font-weight: 500;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+button {
+    z-index: 2;
+    margin: 8px;
+    height: calc(100% - 16px);
+    border-radius: 500px;
+    width: 160px;
+    border: none;
+    background-color: #000000;
+    color: #514f4f;
+    font-size: 16px;
+    transition: all 300ms ease;
+    cursor: pointer;
+}
+
+button:hover {
+    color: #000000;
+    text-shadow:
+        0 0 4px #a11010,
+        0 0 8px #a11010,
+        0 0 16px #a11010,
+        0 0 32px #a11010;
+}
+
+/* FOOTER */
+
+footer {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+}
+
+.footer__logo {
+    width: 150px;
+    height: 150px;
+}
+
+.footer__copyright {
+    color: #2d2c2c9e;
+    font-size: 12px;
+}
+
+/* SEARCH.HTML */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.search__wrapper {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search__header {
+    font-size: 63px;
+    letter-spacing: 4px;
+    margin-bottom: 16px;
+}
+
+.header__input {
+    width: 100%;
+    max-width: 524px;
+    height: 80px;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.search__btn {
+    font-size: 20px;
+}
+
+.container {
+    padding: 48px 0;
+}
+
+.row {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main {
+    height: 100%;
+    min-height: calc(100vh - 400px);
+    background-color: #000000;
+    color: #514f4f;
+}
+
+.filter__wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 32px;
+    padding: 0 40px;
+}
+
+#filter {
+    padding: 6px 12px;
+    background-color: #514f4f;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.results{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 12px;
+}
+
+.result {
+    margin-bottom: 32px;
+    padding: 0 20px;
+}
+
+.poster__img {
+    width: 300px;
+    height: 400px;
+}
+
+.movie__title {
+    padding: 8px 0;
+    width: 300px;
+}
+
+.movies__loading {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.fa-spinner {
+    font-size: 65px;
+    color: #6f8f39;
+    animation: rotate 800ms infinite linear;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    } 
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 1080px) {
+    .header__title {
+        font-size: 70px;
+    }
+}
+
+@media (max-width: 965px) {
+    .header__title {
+        font-size: 60px;
+    }
+    .header__subtitle {
+        font-size: 28px;
+    }
+    .secondary__logo {
+        width: 100px;
+        height: 120px;
+        padding-left: 8px;
+    }
+    .search__btn--index {
+        font-size: 16px;
+    }
+    .header__input--index {
+        max-width: 450px;
+    }
+    .nav {
+        padding: 0 30px;
+    }
+    .navbar {
+        padding: 0 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav__link {
+        font-size: 18px; 
+    }
+    .header__input--index {
+        height: 70px;
+    }
+    .navbar {
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo {
+        width: 150px;
+    }
+    .nav__link {
+        font-size: 16px;
+        margin: 0 14px;
+    }
+    .header__title {
+        font-size: 50px;
+    }
+    .header__subtitle {
+        font-size: 24px;
+    }
+    .secondary__logo {
+        height: 98px;
+    }
+    .title__wrapper {
+        padding-bottom: 70px;
+    }
+}
+
+@media (max-width: 715px) {
+    .poster__img {
+        width: 200px;
+        height: 300px;
+    }
+    .movie__title {
+        width: 200px;
+        font-size: 14px;
+    }
+    .movie__date {
+        font-size: 14px;
+    }
+    .search__header {
+        font-size: 48px;
+    }
+    .header__input {
+        max-width: 460px;
+    }
+}
+
+@media (max-width: 485px) {
+    .nav__link {
+        margin: 0 8px;
+        font-size: 14px; 
+    }
+    .header__title {
+        font-size: 45px;
+    }
+    .header__subtitle {
+        font-size: 20px;
+    }
+    .header__input {
+        max-width: 420px;
+    }
+    .search__btn--index {
+        width: 140px;
+        font-size: 14px;
+    }
+    .search__input--index {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
