@@ -1,0 +1,32 @@
+{
+  "name": "zombiezzombiezzombiez---react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Angella-Goot/ZombiezZombiezZombiez---React.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Angella-Goot/ZombiezZombiezZombiez---React/issues"
+  },
+  "homepage": "https://github.com/Angella-Goot/ZombiezZombiezZombiez---React#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+  
+}
